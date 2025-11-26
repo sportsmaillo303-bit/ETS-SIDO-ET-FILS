@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Produit - Mercerie Moderne</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .product-gallery img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .color-choice, .size-choice {
+      margin-right: 10px;
+      cursor: pointer;
+    }
+    .active-choice {
+      border: 2px solid var(--terracotta);
+      border-radius: 50%;
+    }
+    .related-products .card {
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <nav>
+    <div class="nav-wrapper">
+      <a href="index.html" class="brand-logo" style="color: var(--terracotta); margin-left:20px;">Mercerie</a>
+      <ul class="right hide-on-med-and-down">
+        <li><a href="boutique.html">Boutique</a></li>
+        <li><a href="panier.html">Panier</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container section">
+    <div class="row">
+      <!-- GALERIE PRODUIT -->
+      <div class="col s12 m6">
+        <div class="product-gallery">
+          <img src="img/fil1.jpg" alt="Fil de couture premium" id="main-image">
+          <div class="row">
+            <div class="col s3"><img src="img/fil1.jpg" class="thumbnail" onclick="changeImage(this)"></div>
+            <div class="col s3"><img src="img/fil2.jpg" class="thumbnail" onclick="changeImage(this)"></div>
+            <div class="col s3"><img src="img/fil3.jpg" class="thumbnail" onclick="changeImage(this)"></div>
+            <div class="col s3"><img src="img/fil4.jpg" class="thumbnail" onclick="changeImage(this)"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DÉTAILS PRODUIT -->
+      <div class="col s12 m6">
+        <h4>Fil de couture premium</h4>
+        <p><strong>Prix :</strong> 5,90€</p>
+        <p><strong>Référence :</strong> FIL-001</p>
+
+        <!-- Choix couleur -->
+        <p><strong>Couleur :</strong></p>
+        <span class="color-choice red active-choice" onclick="selectColor(this)" style="background-color:red; width:25px; height:25px; display:inline-block;"></span>
+        <span class="color-choice blue" onclick="selectColor(this)" style="background-color:blue; width:25px; height:25px; display:inline-block;"></span>
+        <span class="color-choice green" onclick="selectColor(this)" style="background-color:green; width:25px; height:25px; display:inline-block;"></span>
+
+        <!-- Choix taille -->
+        <p><strong>Taille :</strong></p>
+        <span class="size-choice btn" onclick="selectSize(this)">Petit</span>
+        <span class="size-choice btn" onclick="selectSize(this)">Moyen</span>
+        <span class="size-choice btn" onclick="selectSize(this)">Grand</span>
+
+        <!-- Ajouter au panier -->
+        <div style="margin-top:20px;">
+          <a class="btn btn-custom" onclick="addToCart()">Ajouter au panier</a>
+        </div>
+
+        <!-- Description détaillée -->
+        <div style="margin-top:20px;">
+          <h5>Description</h5>
+          <p>Fil de couture premium, doux et résistant. Idéal pour tous vos projets de couture, que ce soit pour la décoration, les vêtements ou le patchwork.</p>
+        </div>
+
+        <!-- Avis clients -->
+        <div style="margin-top:20px;">
+          <h5>Avis clients</h5>
+          <p>⭐⭐⭐⭐☆ - Très bon fil, belle qualité.</p>
+          <p>⭐⭐⭐⭐⭐ - Couleur parfaite, agréable à travailler.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Produits similaires -->
+    <div class="section">
+      <h5>Vous aimerez aussi</h5>
+      <div class="row related-products">
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-image">
+              <img src="img/fil2.jpg">
+            </div>
+            <div class="card-content">
+              <p>Fil en coton</p>
+              <p>4,50€</p>
+            </div>
+            <div class="card-action">
+              <a href="produit.html" class="btn btn-small btn-custom">Voir</a>
+            </div>
+          </div>
+        </div>
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-image">
+              <img src="img/fil3.jpg">
+            </div>
+            <div class="card-content">
+              <p>Fil métallisé</p>
+              <p>6,20€</p>
+            </div>
+            <div class="card-action">
+              <a href="produit.html" class="btn btn-small btn-custom">Voir</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="page-footer" style="background-color: var(--bluenight);">
+    <div class="container">
+      <div class="row">
+        <div class="col s12">
+          <p style="color:white;">© 2025 Mercerie Moderne</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    function changeImage(img) {
+      document.getElementById('main-image').src = img.src;
+    }
+
+    function selectColor(el) {
+      document.querySelectorAll('.color-choice').forEach(c => c.classList.remove('active-choice'));
+      el.classList.add('active-choice');
+    }
+
+    function selectSize(el) {
+      document.querySelectorAll('.size-choice').forEach(s => s.classList.remove('active-choice'));
+      el.classList.add('active-choice');
+    }
+
+    function addToCart() {
+      alert('Produit ajouté au panier !');
+      // Ici tu peux ajouter la logique pour connecter au panier JS
+    }
+  </script>
+
+</body>
+</html>

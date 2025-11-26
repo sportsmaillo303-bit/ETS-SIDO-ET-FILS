@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Panier - Mercerie</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-wrapper">
+    <a href="index.html" class="brand-logo" style="color: var(--terracotta); margin-left:20px;">Mercerie</a>
+  </div>
+</nav>
+
+<div class="container section">
+  <h3>Votre panier</h3>
+
+  <ul class="collection">
+    <li class="collection-item">Fil premium — 5.90€</li>
+  </ul>
+
+  <h5>Total : 5.90€</h5>
+
+  <a href="checkout.html" class="btn btn-custom">Commander</a>
+</div>
+
+</body>
+</html>

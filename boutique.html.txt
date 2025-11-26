@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Boutique - Mercerie</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-wrapper">
+      <a href="index.html" class="brand-logo" style="color: var(--terracotta); margin-left:20px;">Mercerie</a>
+      <ul class="right hide-on-med-and-down">
+        <li><a href="panier.html">Panier</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container section">
+    <h2>Boutique</h2>
+
+    <div class="row">
+      <!-- EXEMPLE PRODUIT -->
+      <div class="col s12 m4">
+        <div class="card card-product">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1588410065271-9400e1f75c09">
+          </div>
+          <div class="card-content">
+            <h5>Fil de couture premium</h5>
+            <p>5.90€</p>
+          </div>
+          <div class="card-action">
+            <a href="produit.html" class="btn btn-custom">Voir</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

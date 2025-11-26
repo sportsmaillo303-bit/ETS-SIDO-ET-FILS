@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Paiement - Mercerie</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-wrapper">
+    <a href="index.html" class="brand-logo" style="color: var(--terracotta); margin-left:20px;">Mercerie</a>
+  </div>
+</nav>
+
+<div class="container section">
+  <h3>Finaliser la commande</h3>
+
+  <div class="row">
+    <form class="col s12">
+
+      <h5>Informations personnelles</h5>
+      <input type="text" placeholder="Nom">
+      <input type="email" placeholder="Email">
+
+      <h5>Adresse de livraison</h5>
+      <input type="text" placeholder="Adresse">
+      <input type="text" placeholder="Ville">
+
+      <h5>Paiement</h5>
+      <input type="text" placeholder="Numéro de carte">
+
+      <a class="btn btn-custom">Confirmer</a>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+:root {
+  --beige: #f4efe7;
+  --terracotta: #c97452;
+  --sage: #9cb4a4;
+  --bluenight: #1c2a39;
+  --accent: #d9a77b;
+}
+
+body {
+  background: var(--beige);
+  font-family: "Inter", sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: "Playfair Display", serif;
+}
+
+.nav-wrapper {
+  background: white !important;
+  border-bottom: 3px solid var(--terracotta);
+}
+
+.hero {
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.45);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.card-product {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.btn-custom {
+  background: var(--terracotta) !important;
+}
